@@ -1,0 +1,78 @@
+/* ===== Cart ===== */
+.cart-section {
+  background: #faf9f4;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 35px;
+  background: #24452d;
+  color: #fff;
+}
+
+footer small {
+  color: #d9d9c8;
+}
+
+/* ===== Responsive ===== */
+
+/* Tablet: 4 columns is too cramped */
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 45px 7%;
+  }
+
+  .product-image {
+    height: 130px;
+  }
+
+  .product-image span {
+    font-size: 50px;
+  }
+
+  .product-bottom {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .mode-selector button {
+    padding: 16px 10px;
+    font-size: 15px;
+  }
+
+  /* Admin page (moved here from the top of the file) */
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header h1 {
+    font-size: 20px;
+  }
+
+  .admin-content {
+    padding: 20px 14px;
+  }
+}
+
